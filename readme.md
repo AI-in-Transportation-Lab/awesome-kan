@@ -14,7 +14,7 @@ Whether you are a researcher, developer, or enthusiast, this collection provides
 
 
 ## Last Updated
-December 14, 2026 at 11:27:34 AM UTC
+December 15, 2026 at 05:31:21 PM UTC
 
 
 ## Table of Contents
@@ -41,7 +41,7 @@ December 14, 2026 at 11:27:34 AM UTC
 - **2021** - [The Kolmogorov-Arnold representation theorem revisited](https://arxiv.org/abs/2007.15884)
 - **2021** - [The Kolmogorov Superposition Theorem can Break the Curse of Dimension When Approximating High Dimensional Functions](https://arxiv.org/abs/2112.09963)
 
-## Papers (974)
+## Papers (981)
 - [KAN: Kolmogorov-Arnold Networks](https://arxiv.org/abs/2404.19756)
 - [KAN 2.0: Kolmogorov-Arnold Networks Meet Science](https://arxiv.org/abs/2408.10205)
 - [A Survey on Kolmogorov-Arnold Networks](https://arxiv.org/abs/2411.06078)
@@ -1016,6 +1016,13 @@ December 14, 2026 at 11:27:34 AM UTC
 - [Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning](https://arxiv.org/abs/2612.17312)
 - [Reduced order modeling of parameterized problems with discontinuities via spline-based learning](https://arxiv.org/abs/2612.17053)
 - [Symbolic identification of high-dimensional nonlinear port-Hamiltonian systems on graphs](https://arxiv.org/abs/2612.18290)
+- [Quasi-periodic traveling waves of the Kawahara equation](https://arxiv.org/abs/2612.22571)
+- [FAKAN: Feature-Adaptive KAN with Conflict-Driven Spline Refinement for Domain-Incremental Learning](https://arxiv.org/abs/2612.22438)
+- [Forgetting-Resistant Few-Shot Adaptation in Medical Imaging via Localized Plasticity in Kolmogorov-Arnold Networks](https://arxiv.org/abs/2612.22116)
+- [Can Neural Networks Approach the Optimum Bayes Estimator in Dense Multi-Emitter Localization Microscopy?](https://arxiv.org/abs/2609.20465)
+- [A Unified Physics-Informed Kolmogorov-Arnold Neural Operator for Multi-Regime Boltzmann-BGK Simulation Using Chebyshev and B-Spline Bases](https://arxiv.org/abs/2612.20100)
+- [Physics-Informed Learning for Quadrotor Dynamics](https://arxiv.org/abs/2612.19549)
+- [EA-ChebyKANConv: A Kolmogorov--Arnold Convolutional Layer with Learnable Local Normalisation for Image Classification and Physics-Informed PDE Solving](https://arxiv.org/abs/2612.19216)
 
 
 ## Library
