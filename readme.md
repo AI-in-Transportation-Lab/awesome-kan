@@ -14,7 +14,7 @@ Whether you are a researcher, developer, or enthusiast, this collection provides
 
 
 ## Last Updated
-December 30, 2026 at 04:02:56 AM UTC
+December 31, 2026 at 04:14:29 AM UTC
 
 
 ## Table of Contents
@@ -41,7 +41,7 @@ December 30, 2026 at 04:02:56 AM UTC
 - **2021** - [The Kolmogorov-Arnold representation theorem revisited](https://arxiv.org/abs/2007.15884)
 - **2021** - [The Kolmogorov Superposition Theorem can Break the Curse of Dimension When Approximating High Dimensional Functions](https://arxiv.org/abs/2112.09963)
 
-## Papers (1003)
+## Papers (1008)
 - [KAN: Kolmogorov-Arnold Networks](https://arxiv.org/abs/2404.19756)
 - [KAN 2.0: Kolmogorov-Arnold Networks Meet Science](https://arxiv.org/abs/2408.10205)
 - [A Survey on Kolmogorov-Arnold Networks](https://arxiv.org/abs/2411.06078)
@@ -1045,6 +1045,11 @@ December 30, 2026 at 04:02:56 AM UTC
 - [EGAT-KAN: Edge-Aware Graph Attention Kolmogorov-Arnold Network for Intrusion Detection](https://arxiv.org/abs/2612.43469)
 - [Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code](https://arxiv.org/abs/2612.45126)
 - [Geometry-conditioned GaN HEMT modeling for DTCO with robust Sobolev KANs and symbolic distillation](https://arxiv.org/abs/2612.43700)
+- [Physics-informed Fourier Basis Neural Network for Fluid Mechanics](https://arxiv.org/abs/2508.02166)
+- [Kolmogorov-Arnold networks on quantum data](https://arxiv.org/abs/2612.47974)
+- [Superconvergent Supersymmetric Quantum Mechanics: Hamiltonian Twists, Finite Orders and Analytic Continuation](https://arxiv.org/abs/2612.47472)
+- [Non-ergodic operator dynamics in fully-connected quantum spin models](https://arxiv.org/abs/2612.46790)
+- [Phaseout and Morphing: Two Routes from Quantum Integrability to Chaos](https://arxiv.org/abs/2611.18777)
 
 
 ## Library
