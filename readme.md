@@ -1098,6 +1098,7 @@ December 31, 2026 at 04:14:29 AM UTC
 - [CF-KAN](https://github.com/jindeok/CF-KAN) - A KAN-based collaborative filtering algorithm designed for recommender systems.
 - [TKAT](https://github.com/remigenet/TKAT) - A Kolmogorov-Arnold Transformer (KAT) model optimized for time-series forecasting.
 - [KAN4Graph](https://github.com/yueliu1999/KAN4Graph) - An application of KAN for Graph Neural Networks (GNNs) and graph-based machine learning tasks.
+- [nfkn](https://github.com/vitaliy-ch25/nfkn) - PyTorch implementation of arbitrary-depth Neuro-Fuzzy Kolmogorov's Networks (a KAN variant with zero residual branch and layer-shared per-input knots) with scikit-learn integration.
 
 
 
